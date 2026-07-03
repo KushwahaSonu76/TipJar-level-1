@@ -63,13 +63,13 @@ The **Stellar Tip Jar** is a fully functional, testnet-based payment decentraliz
 ## Screenshots
 
 ### Wallet Connected
-![wallet-connected](./screenshots/wallet-connected.png)
+![wallet-connected](image.png)
 
 ### Balance Displayed
-![balance](./screenshots/balance.png)
+![balance](image-1.png)
 
 ### Successful Transaction
-![transaction-success](./screenshots/tx-success.png)
+![transaction-success](image-2.png)
 
 ## Network Info
 

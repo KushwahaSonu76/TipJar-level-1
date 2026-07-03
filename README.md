@@ -99,4 +99,4 @@ src/
 - **Testnet only, not for mainnet use:** This dApp is explicitly built and configured for the Stellar Testnet. Do not send real assets or connect a mainnet account.
 - **Requires Freighter extension:** The application relies exclusively on the Freighter browser extension to securely sign transactions. Mobile browsers are not currently supported unless they run compatible extension wrappers.
 
-<!-- commit iteration 5 -->
+<!-- commit iteration 6 -->
